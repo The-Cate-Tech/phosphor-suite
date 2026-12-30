@@ -22,7 +22,7 @@ Everyday utilities:
 - Read: a PDF reader that fills forms, signs and annotates. (0.1.0 built)
 - Shot: screenshots and recordings that redact themselves.
 - Disk: drive health in plain English, a space map and safe cleanup.
-- Share: device-to-device transfer over the LAN or Tailscale.
+- Share: device-to-device transfer over the LAN, compatible with LocalSend. Tailscale devices by themselves come later. (0.1.0 built)
 - Notes: Markdown notes with voice capture and "ask my notes".
 - Show: a presentation maker.
 
@@ -39,7 +39,8 @@ This order is a suggestion. Dennis decides.
 
 ## Phosphor as conductor
 
-- Discovery: Phosphor scans `$XDG_RUNTIME_DIR` for `phosphor-*.sock` and reads each app's `--tool-schema`. Any app that's running with its bus on becomes a tool.
+- Discovery: each app installs `/usr/share/phosphor/tools/<app>.json`, which names its `--tool-schema` and `call` commands, so it doesn't have to be running. The contract is [CONNECTOR.md](https://github.com/The-Cate-Tech/phosphor-doctor/blob/main/docs/CONNECTOR.md) in phosphor-doctor.
+- Knowing how the apps work (Dennis, 2026-12-30): each app installs a guide in `/usr/share/phosphor/guides/`. Phosphor Local AI shows them on its how-to channel, CH7 MANUAL, and its models look things up in them. Linking the apps and reading the guides together are Local AI's [very next update](https://github.com/The-Cate-Tech/phosphor/blob/main/docs/ROADMAP.md).
 - Chains, each step proposed and approved:
   - "Scan this and file it under taxes": Scan → OCR → Fi proposes the folder.
   - "Why is my PC slow?": Doctor plus Disk, as one answer.

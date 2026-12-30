@@ -76,4 +76,6 @@ Open question: should the older letter icons (Pm, Ph, Pd, PF, Pt) move to words 
 - Facts come from code, words come from the model. A deterministic engine computes numbers, reads logs, runs checks and does conversions. The model explains, names, summarises and drafts.
 - Models are user-loaded GGUFs and never bundled. The transport is a loopback llama-server or a running Phosphor. Both are off by default.
 - AI output is always labelled as AI output in the UI.
+- Warnings before a model may use an app (Dennis, 2026-12-30). Before the link is switched on, and at every request that does something: models can make mistakes, here is exactly what it asks for, look before you agree. Point to Local AI's how-to page, CH7 MANUAL. "No" is what Enter, Escape and closing mean. Why: a model can misread, or be led on by something it read, and some things can't be undone. Phosphor Share is the example.
+- Every app ships a guide (Dennis, 2026-12-30): `/usr/share/phosphor/guides/<app>.md`, named by `guide` in its tools file. `##` a section, `###` a question that names the app, then an answer that stands alone. Why: a model that looks things up is right the day an app changes. It changes with the app, in the same push.
 - Every app works fully without a model. A model makes an app nicer; it never decides whether the app works.

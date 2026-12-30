@@ -12,27 +12,29 @@ See [DESIGN-GUIDE.md](DESIGN-GUIDE.md). In short: GPL-3.0-or-later, Phosphor Mod
 
 ## Apps
 
-### Planned (repos hold docs only)
+### Planned
+
+State on 2026-12-20. Some of these have been started since; their own repos say how far they are.
 
 | App | State |
 |---|---|
-| [Phosphor Doctor](https://github.com/The-Cate-Tech/phosphor-doctor) | Planning repo, docs only. Newcomer rescue. 4 open questions. |
 | [Phosphor Drivers](https://github.com/The-Cate-Tech/phosphor-drivers) | Planning repo, docs only. Newcomer rescue. 2 open questions. |
-| [Phosphor Rewind](https://github.com/The-Cate-Tech/phosphor-rewind) | Planning repo, docs only. Newcomer rescue. 1 open questions. |
 | [Phosphor Vault](https://github.com/The-Cate-Tech/phosphor-vault) | Planning repo, docs only. Newcomer rescue / home server. 3 open questions. |
 | [Phosphor Migrate](https://github.com/The-Cate-Tech/phosphor-migrate) | Planning repo, docs only. Newcomer rescue. 2 open questions. |
 | [Phosphor Shield](https://github.com/The-Cate-Tech/phosphor-shield) | Planning repo, docs only. Newcomer rescue. 3 open questions. |
-| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | Planning repo, docs only. Everyday utilities. 2 open questions. |
 | [Phosphor Shot](https://github.com/The-Cate-Tech/phosphor-shot) | Planning repo, docs only. Everyday utilities. 2 open questions. |
-| [Phosphor Disk](https://github.com/The-Cate-Tech/phosphor-disk) | Planning repo, docs only. Everyday utilities. 1 open questions. |
-| [Phosphor Share](https://github.com/The-Cate-Tech/phosphor-share) | Planning repo, docs only. Everyday utilities. 2 open questions. |
-| [Phosphor Notes](https://github.com/The-Cate-Tech/phosphor-notes) | Planning repo, docs only. Everyday utilities. 2 open questions. |
 | [Phosphor Show](https://github.com/The-Cate-Tech/phosphor-show) | Planning repo, docs only. Everyday utilities. 3 open questions. |
 
 ### Built or released
 
-| App | State (2026-12-20) |
+| App | State (first six rows 2026-12-30, the rest 2026-12-20) |
 |---|---|
+| [Phosphor Doctor](https://github.com/The-Cate-Tech/phosphor-doctor) | 0.2.0. Says in plain English what's wrong, and shows the fix before it runs. |
+| [Phosphor Rewind](https://github.com/The-Cate-Tech/phosphor-rewind) | 0.2.0. Undo for updates, and encrypted backups. |
+| [Phosphor Disk](https://github.com/The-Cate-Tech/phosphor-disk) | 0.1.0. Drive health, a space map and safe cleanup. |
+| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | 0.1.0. Scanner and printer setup, searchable PDFs. |
+| [Phosphor Notes](https://github.com/The-Cate-Tech/phosphor-notes) | 0.1.0. Notes and sticky notes. |
+| [Phosphor Share](https://github.com/The-Cate-Tech/phosphor-share) | 0.1.0, built 2026-12-30. Files between your own devices, with LocalSend's protocol. Not tried with a real phone yet. |
 | [Phosphor](https://github.com/The-Cate-Tech/phosphor) | Released. Retro-CRT voice front end for local LLMs. |
 | [Phosphor Link](https://github.com/The-Cate-Tech/phosphor-link) | Repo live. Android remote for Phosphor over Tailscale. |
 | [Phosphor U](https://github.com/The-Cate-Tech/phosphor-u) | Repo live. Standalone on-phone local AI. |
