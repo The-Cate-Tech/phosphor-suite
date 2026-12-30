@@ -32,7 +32,7 @@ State on 2026-12-20. Some of these have been started since; their own repos say 
 | [Phosphor Doctor](https://github.com/The-Cate-Tech/phosphor-doctor) | 0.2.0. Says in plain English what's wrong, and shows the fix before it runs. |
 | [Phosphor Rewind](https://github.com/The-Cate-Tech/phosphor-rewind) | 0.2.0. Undo for updates, and encrypted backups. |
 | [Phosphor Disk](https://github.com/The-Cate-Tech/phosphor-disk) | 0.1.0. Drive health, a space map and safe cleanup. |
-| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | 0.1.0. Scanner and printer setup, searchable PDFs. |
+| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | 0.1.1. Scanner and printer setup, searchable PDFs. |
 | [Phosphor Notes](https://github.com/The-Cate-Tech/phosphor-notes) | 0.1.0. Notes and sticky notes. |
 | [Phosphor Share](https://github.com/The-Cate-Tech/phosphor-share) | 0.1.0, built 2026-12-30. Files between your own devices, with LocalSend's protocol. Not tried with a real phone yet. |
 | [Phosphor](https://github.com/The-Cate-Tech/phosphor) | Released. Retro-CRT voice front end for local LLMs. |
