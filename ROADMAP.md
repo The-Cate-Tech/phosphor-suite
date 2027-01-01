@@ -8,34 +8,41 @@ Answer the app's OPEN-QUESTIONS.md first and move each answer into its DECISIONS
 
 ## The new apps
 
+Which are released, and in which version, is in the [README](README.md#apps). Below is what each is for, including parts that are still to come.
+
 Newcomer rescue:
 - Doctor: "something's wrong" explained in plain English, with the fix shown before it runs. Works at a TTY with no graphics.
 - Drivers: NVIDIA, Secure Boot and Wi-Fi drivers as a wizard, with a safe-graphics fallback.
 - Rewind: rollback before updates, plus encrypted backups to a drive or the NAS.
 - Vault: the NAS app. A Rocky NAS without an appliance OS: SELinux-correct shares, drive/RAID health over time, proven backups, a 3-2-1 view, Proton Drive off-site.
 - Migrate: bring a Windows drive's life over.
+- Help: ask a person you trust; they suggest a fix, you approve it.
 - Shield: an honest security and privacy checklist, plus "who phoned home".
 
 Everyday utilities:
-- Convert: any file to any format, offline. (0.1.0 released)
+- Convert: any file to any format, offline.
 - Scan: scanner and printer setup, scanning to searchable PDF, auto-filing.
-- Read: a PDF reader that fills forms, signs and annotates. (0.1.0 built)
+- Read: a PDF reader that fills forms, signs and annotates.
 - Shot: screenshots and recordings that redact themselves.
 - Disk: drive health in plain English, a space map and safe cleanup.
-- Share: device-to-device transfer over the LAN, compatible with LocalSend. Tailscale devices by themselves come later. (0.1.0 built)
+- Share: device-to-device transfer over the LAN, compatible with LocalSend. Tailscale devices by themselves come later.
 - Notes: Markdown notes with voice capture and "ask my notes".
 - Show: a presentation maker.
+- Sheets: a spreadsheet.
+- Text: a plain text editor.
+- Image: a picture viewer.
+- Search: a web browser that keeps nothing.
+- Monitor: what heats and slows your PC.
+- Traffic: which app talks to whom, with a switch for each app's internet.
+- Remote, with Receiver on Android: your PC's screen on your phone.
 
-## Suggested build order
+Community and learning:
+- Host: your own invite-only social site. (beta)
+- Climb: getting certified, as a game. (beta)
 
-1. Doctor: reuses Phosphor's model work, shares petra-checks with Petra Setup, and turns Petra into "Linux for people who'd otherwise quit".
-2. Drivers and Rewind: the other two reasons newcomers leave. Vault follows Rewind, because it reuses Rewind's restic engine.
-3. Scan (Convert and Read are already built): the most common daily asks.
-4. Shield, Disk, Shot, Share, Notes.
-5. Migrate (needs Petra Setup integration).
-6. Show (biggest app; it shares Doc Doc's engine, so it's easier once Doc Doc is mature).
+## What's next
 
-This order is a suggestion. Dennis decides.
+Every app above has a first version. Next is a testing pass on real hardware, on GNOME and KDE, before any new app. RHEL and its family come first, then Fedora. AppImage, .deb, Arch and Flatpak packages follow once the RPMs are fully tested.
 
 ## Phosphor as conductor
 

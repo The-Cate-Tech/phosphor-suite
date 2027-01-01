@@ -22,7 +22,7 @@ More: [the-cate-tech.github.io/phosphor-packages](https://the-cate-tech.github.i
 
 ## Apps
 
-37 desktop apps, as published in the repository on 2027-01-01. Many are first versions; each app's testing notes say what was tried and what wasn't.
+38 desktop apps, as published in the repository on 2027-01-01. Many are first versions; each app's testing notes say what was tried and what wasn't.
 
 | App | What you do with it | Version |
 |---|---|---|
@@ -62,11 +62,17 @@ More: [the-cate-tech.github.io/phosphor-packages](https://the-cate-tech.github.i
 | [Phosphor Text](https://github.com/The-Cate-Tech/phosphor-text) | Write and edit text files safely | 0.1.0 |
 | [Phosphor Traffic](https://github.com/The-Cate-Tech/phosphor-traffic) | See who your PC talks to | 0.1.0 |
 | [Phosphor U Desktop](https://github.com/The-Cate-Tech/phosphor-u-desktop) | Talk with AI on your own computer | 0.1.0 |
+| [Phosphor Vault](https://github.com/The-Cate-Tech/phosphor-vault) | Look after your NAS | 0.1.0 |
 | [Phosphor Watch](https://github.com/The-Cate-Tech/phosphor-watch) | Play videos and music | 0.2.0 |
 
 For Android: [Phosphor Link](https://github.com/The-Cate-Tech/phosphor-link), a remote for Phosphor Local AI over your own Tailscale network, and [Phosphor U](https://github.com/The-Cate-Tech/phosphor-u), local AI on the phone itself.
 
-Not released yet: [Phosphor Vault](https://github.com/The-Cate-Tech/phosphor-vault) (network storage) and [Phosphor Migrate](https://github.com/The-Cate-Tech/phosphor-migrate) (moving from Windows).
+Not in the repository yet:
+
+- [Phosphor Migrate](https://github.com/The-Cate-Tech/phosphor-migrate) (moving from Windows) waits for a test with a real Windows drive.
+- [Phosphor Remote](https://github.com/The-Cate-Tech/phosphor-remote) (your PC's screen on your phone) waits for a test on KDE. Its Android side is [Phosphor Receiver](https://github.com/The-Cate-Tech/phosphor-receiver).
+
+[P-Docs (Beta)](https://github.com/The-Cate-Tech/p-docs-beta) is the test bed for Doc-Docs' next engine, not an app to install.
 
 ## Fedora, EPEL and COPR
 
