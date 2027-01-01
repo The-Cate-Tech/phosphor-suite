@@ -13,6 +13,9 @@ Same files, same meaning, in every repo, so any app can be picked up cold.
 | PRIVACY.md | Exactly what touches the network and how that's proven offline |
 | TESTING.md | Container and Petra test plan, safety checks |
 | CHANGELOG.md | Per release |
+| AI-POLICY.md | An exact copy of the one here. README has an "AI assistance" section that links to it |
+| CONTRIBUTING.md | How to send a change, sign-off, AI disclosure |
+| SECURITY.md | How to report a hole in private |
 | TRADEMARKS.md | Names and icon; forks rename |
 | docs/HANDOFF.md | The original planning brief, frozen |
 | docs/ICON.md | The icon spec |

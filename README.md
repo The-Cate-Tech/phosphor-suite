@@ -10,48 +10,71 @@ A complete, private, offline-first set of everyday tools for RHEL/Rocky 10+ (and
 
 See [DESIGN-GUIDE.md](DESIGN-GUIDE.md). In short: GPL-3.0-or-later, Phosphor Modern look, word icons, no telemetry, offline proof in CI, propose/approve/journal/undo, facts from code and words from the model, RHEL/Rocky 10+ first, six package formats.
 
+## Get the apps
+
+On Rocky, RHEL or Alma 10, one command adds the repository. After that the apps are in GNOME Software and KDE Discover, and update with the system:
+
+```
+sudo dnf install https://the-cate-tech.github.io/phosphor-packages/phosphor-repo.rpm
+```
+
+More: [the-cate-tech.github.io/phosphor-packages](https://the-cate-tech.github.io/phosphor-packages)
+
 ## Apps
 
-### Planned
+37 desktop apps, as published in the repository on 2027-01-01. Many are first versions; each app's testing notes say what was tried and what wasn't.
 
-State on 2026-12-20. Some of these have been started since; their own repos say how far they are.
+| App | What you do with it | Version |
+|---|---|---|
+| [Phosphor Burn](https://github.com/The-Cate-Tech/phosphor-burn) | Archive files to Blu-ray and M-DISC | 0.2.0 |
+| [Phosphor Calculator](https://github.com/The-Cate-Tech/phosphor-calculator) | Exact sums, with the working shown | 0.2.0 |
+| [Phosphor Climb](https://github.com/The-Cate-Tech/phosphor-climb) | Turn getting certified into a game | 0.2.0 |
+| [Phosphor Convert](https://github.com/The-Cate-Tech/phosphor-convert) | Convert files offline | 0.1.0 |
+| [Phosphor Date](https://github.com/The-Cate-Tech/phosphor-date) | Keep dates and alarms on your PC | 0.2.0 |
+| [Phosphor Disk](https://github.com/The-Cate-Tech/phosphor-disk) | Check drive health, free up space | 0.1.0 |
+| [Phosphor Doc-Docs](https://github.com/The-Cate-Tech/phosphor-doc-doc) | Write and edit documents | 0.1.1 |
+| [Phosphor Doctor](https://github.com/The-Cate-Tech/phosphor-doctor) | Find and repair PC problems | 0.2.2 |
+| [Phosphor Drivers](https://github.com/The-Cate-Tech/phosphor-drivers) | Find what needs a driver, safely | 0.2.0 |
+| [Phosphor Files](https://github.com/The-Cate-Tech/phosphor-files) | Browse and search your files | 0.1.2 |
+| [Phosphor Film](https://github.com/The-Cate-Tech/phosphor-film) | Edit video from real cameras | 0.2.1 |
+| [Phosphor Help](https://github.com/The-Cate-Tech/phosphor-help) | Ask a trusted friend about your PC | 0.1.0 |
+| [Phosphor Host](https://github.com/The-Cate-Tech/phosphor-host) | Run your own social site (beta) | 0.1.0 |
+| [Phosphor Image](https://github.com/The-Cate-Tech/phosphor-image) | Look at your pictures | 0.1.0 |
+| [Phosphor Lin2Win](https://github.com/The-Cate-Tech/Lin2Win) | Create bootable install USBs | 0.1.3 |
+| [Phosphor Local AI](https://github.com/The-Cate-Tech/phosphor) | Chat, talk and draw with offline AI | 0.20.0 |
+| [Phosphor Mic](https://github.com/The-Cate-Tech/phosphor-mic) | Clean up your voice in real time | 0.2.0 |
+| [Phosphor Monitor](https://github.com/The-Cate-Tech/phosphor-monitor) | See what heats and slows your PC | 0.1.1 |
+| [Phosphor Network](https://github.com/The-Cate-Tech/phosphor-network) | Share Wi-Fi through your VPN | 0.1.2 |
+| [Phosphor Notes](https://github.com/The-Cate-Tech/phosphor-notes) | Write notes, lists and stickies | 0.1.0 |
+| [Phosphor Petra Installer](https://github.com/The-Cate-Tech/petra-setup) | Set up a new Rocky or RHEL desktop | 0.5.0 |
+| [Phosphor Photo](https://github.com/The-Cate-Tech/phosphor-photo) | Develop and grade RAW photos | 0.2.0 |
+| [Phosphor React](https://github.com/The-Cate-Tech/phosphor-react) | Record reaction and demo videos | 0.1.1 |
+| [Phosphor Read](https://github.com/The-Cate-Tech/phosphor-read) | Fill, sign and annotate PDFs | 0.1.2 |
+| [Phosphor Rewind](https://github.com/The-Cate-Tech/phosphor-rewind) | Undo updates and back up your files | 0.2.0 |
+| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | Turn paper into searchable PDFs | 0.1.1 |
+| [Phosphor Search](https://github.com/The-Cate-Tech/phosphor-search) | Browse the web and leave no trace | 0.1.0 |
+| [Phosphor Share](https://github.com/The-Cate-Tech/phosphor-share) | Send files between your devices | 0.1.0 |
+| [Phosphor Sheets](https://github.com/The-Cate-Tech/phosphor-sheets) | Work with numbers and charts | 0.1.1 |
+| [Phosphor Shield](https://github.com/The-Cate-Tech/phosphor-shield) | See how safe your PC is | 0.1.0 |
+| [Phosphor Shot](https://github.com/The-Cate-Tech/phosphor-shot) | Hide secrets in your screenshots | 0.1.0 |
+| [Phosphor Show](https://github.com/The-Cate-Tech/phosphor-show) | Make and present slides | 0.1.0 |
+| [Phosphor Terminal](https://github.com/The-Cate-Tech/pt) | Run commands and containers | 0.2.1 |
+| [Phosphor Text](https://github.com/The-Cate-Tech/phosphor-text) | Write and edit text files safely | 0.1.0 |
+| [Phosphor Traffic](https://github.com/The-Cate-Tech/phosphor-traffic) | See who your PC talks to | 0.1.0 |
+| [Phosphor U Desktop](https://github.com/The-Cate-Tech/phosphor-u-desktop) | Talk with AI on your own computer | 0.1.0 |
+| [Phosphor Watch](https://github.com/The-Cate-Tech/phosphor-watch) | Play videos and music | 0.2.0 |
 
-| App | State |
-|---|---|
-| [Phosphor Drivers](https://github.com/The-Cate-Tech/phosphor-drivers) | Planning repo, docs only. Newcomer rescue. 2 open questions. |
-| [Phosphor Vault](https://github.com/The-Cate-Tech/phosphor-vault) | Planning repo, docs only. Newcomer rescue / home server. 3 open questions. |
-| [Phosphor Migrate](https://github.com/The-Cate-Tech/phosphor-migrate) | Planning repo, docs only. Newcomer rescue. 2 open questions. |
-| [Phosphor Shield](https://github.com/The-Cate-Tech/phosphor-shield) | Planning repo, docs only. Newcomer rescue. 3 open questions. |
-| [Phosphor Shot](https://github.com/The-Cate-Tech/phosphor-shot) | Planning repo, docs only. Everyday utilities. 2 open questions. |
-| [Phosphor Show](https://github.com/The-Cate-Tech/phosphor-show) | Planning repo, docs only. Everyday utilities. 3 open questions. |
+For Android: [Phosphor Link](https://github.com/The-Cate-Tech/phosphor-link), a remote for Phosphor Local AI over your own Tailscale network, and [Phosphor U](https://github.com/The-Cate-Tech/phosphor-u), local AI on the phone itself.
 
-### Built or released
+Not released yet: [Phosphor Vault](https://github.com/The-Cate-Tech/phosphor-vault) (network storage) and [Phosphor Migrate](https://github.com/The-Cate-Tech/phosphor-migrate) (moving from Windows).
 
-| App | State (first six rows 2026-12-30, the rest 2026-12-20) |
-|---|---|
-| [Phosphor Doctor](https://github.com/The-Cate-Tech/phosphor-doctor) | 0.2.0. Says in plain English what's wrong, and shows the fix before it runs. |
-| [Phosphor Rewind](https://github.com/The-Cate-Tech/phosphor-rewind) | 0.2.0. Undo for updates, and encrypted backups. |
-| [Phosphor Disk](https://github.com/The-Cate-Tech/phosphor-disk) | 0.1.0. Drive health, a space map and safe cleanup. |
-| [Phosphor Scan](https://github.com/The-Cate-Tech/phosphor-scan) | 0.1.1. Scanner and printer setup, searchable PDFs. |
-| [Phosphor Notes](https://github.com/The-Cate-Tech/phosphor-notes) | 0.1.0. Notes and sticky notes. |
-| [Phosphor Share](https://github.com/The-Cate-Tech/phosphor-share) | 0.1.0, built 2026-12-30. Files between your own devices, with LocalSend's protocol. Not tried with a real phone yet. |
-| [Phosphor](https://github.com/The-Cate-Tech/phosphor) | Released. Retro-CRT voice front end for local LLMs. |
-| [Phosphor Link](https://github.com/The-Cate-Tech/phosphor-link) | Repo live. Android remote for Phosphor over Tailscale. |
-| [Phosphor U](https://github.com/The-Cate-Tech/phosphor-u) | Repo live. Standalone on-phone local AI. |
-| [Phosphor Mic](https://github.com/The-Cate-Tech/phosphor-mic) | Repo live. PipeWire mic tuner. Holds the shared design tokens. |
-| [Phosphor Burn](https://github.com/The-Cate-Tech/phosphor-burn) | Repo live. Blu-ray/M-DISC burner. |
-| [Phosphor Photo](https://github.com/The-Cate-Tech/phosphor-photo) | Repo live. RAW/JPG editor and grader. |
-| [Pt](https://github.com/The-Cate-Tech/pt) | Repo live. Terminal (Ptyxis fork). |
-| [Phosphor Date](https://github.com/The-Cate-Tech/phosphor-date) | Repo live. Calendar and alarms. |
-| [Phosphor Doc Doc](https://github.com/The-Cate-Tech/phosphor-doc-doc) | Repo live. Word processor (LibreOfficeKit engine). |
-| [Phosphor Convert](https://github.com/The-Cate-Tech/phosphor-convert) | Repo live, 0.1.0. Goal-first offline converter. |
-| [Lin2Win](https://github.com/The-Cate-Tech/Lin2Win) | Repo live. Windows/Linux install USB maker. |
-| [Petra Setup](https://github.com/The-Cate-Tech/petra-setup) | Repo live. Post-install setup for Rocky 10+. |
-| [Phosphor Fi Files](https://github.com/The-Cate-Tech/phosphor-fi) | Built 0.1.0 on Petra (~/Documents/phosphor-fi-0.1.0). Not pushed yet. |
-| [Phosphor Film](https://github.com/The-Cate-Tech/phosphor-film) | Built 0.1.0 on Petra (~/Documents/phosphor-film-0.1.0). Not pushed yet. |
-| [Phosphor Network](https://github.com/The-Cate-Tech/phosphor-network) | Built 0.1.0 on Petra (~/Documents/phosphor-network-0.1.0). Not pushed yet. |
-| [Phosphor Read](https://github.com/The-Cate-Tech/phosphor-read) | Built 0.1.0 on Petra (~/Documents/phosphor-read-0.1.0). Not pushed yet. |
-| [Phosphor Calculator](https://github.com/The-Cate-Tech/phosphor-calculator) | 0.1.0 built in its own chat as a git bundle. Not on Petra or GitHub yet. |
+## Fedora, EPEL and COPR
+
+Where each app stands, with spec files: [phosphor-packages/fedora](https://github.com/The-Cate-Tech/phosphor-packages/blob/main/fedora/README.md).
+
+## AI assistance
+
+The suite is written with AI assistance (Claude, by Anthropic). Dennis Godowsky decides what it does and answers for it. The policy for every repository is [AI-POLICY.md](AI-POLICY.md); change it here first.
 
 ## Docs here
 
