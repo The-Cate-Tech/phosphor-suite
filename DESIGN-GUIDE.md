@@ -58,8 +58,8 @@ Open question: should the older letter icons (Pm, Ph, Pd, PF, Pt) move to words 
 - Offline proof: CI runs `--selftest` and the main flows under `unshare -rn` (no network), so "zero telemetry" is tested, not just claimed.
 - GPL-2.0-only tools (e.g. nvme-cli) are called as separate programs, never linked.
 - Never run the GUI as root. Privileged steps go through a small helper with narrow polkit actions, one action per job.
-- Packages: AppImage, RPM (el10, built with `rpmbuild -ta` on clean Rocky; the reference build), .deb (Debian stable), an Arch PKGBUILD (AUR-ready), Flatpak, source plus vendored tarballs, SHA256SUMS. RHEL/Rocky 10+ is the main target and must work first and best. The Flatpak is kept Flathub-shaped but not submitted until the suite is ready. If an app needs host access that makes the sandbox meaningless, its docs say so plainly.
-- Testing: clean containers on Rocky 10.3, Fedora, Arch and Debian. Then on Petra for real.
+- Packages: RPM first (el10, built with `rpmbuild -ta` on clean Rocky; the reference build), then AppImage, with source plus vendored tarballs and SHA256SUMS. .deb (Debian stable) and an Arch PKGBUILD follow once the RPMs are fully tested. RHEL/Rocky 10+ is the main target and must work first and best. No Flatpak in releases for now: [ROADMAP.md](ROADMAP.md#packages) says what has to happen first.
+- Testing: clean containers on Rocky 10.3, Fedora, Arch and Debian. Then on Petra for real, on GNOME and on KDE Plasma.
 - Delivery: a git bundle plus artifacts in ~/Documents/phosphor-<name>-<version>/. Dennis pushes from his own terminal.
 
 ## Stack

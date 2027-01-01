@@ -24,7 +24,7 @@ Then open **Software** or **Discover**, search for **phosphor**, and install wha
 
 ## Apps
 
-Many are first versions. Each app's testing notes say what was tried and what wasn't.
+Many are first versions. Dennis Godowsky opens and tries the released apps on both GNOME and KDE Plasma (his statement, 1 January 2027). Each app's testing notes say what was checked in detail, and what wasn't.
 
 ### Keep your PC healthy
 

@@ -42,7 +42,22 @@ Community and learning:
 
 ## What's next
 
-Every app above has a first version. Next is a testing pass on real hardware, on GNOME and KDE, before any new app. RHEL and its family come first, then Fedora. AppImage, .deb, Arch and Flatpak packages follow once the RPMs are fully tested.
+Every app above has a first version. Next is a testing pass on real hardware, on GNOME and KDE, before any new app. RHEL and its family come first, then Fedora.
+
+## Packages
+
+- **RPM first**, from the signed Phosphor repository, for Rocky, RHEL and AlmaLinux 10.
+- **AppImage next.** It matters more to the suite right now than Flatpak.
+- **.deb and Arch** follow once the RPMs are fully tested.
+- **Flatpak: later** (Dennis, 2027-01-01). New releases don't include one. Flatpaks return after a proof of concept passes and the suite has first been accepted by one of these: Fedora's package collection, EPEL, RPM Fusion, or Red Hat's own repositories. Flatpaks that are already published stay where they are, and aren't updated. The recipes stay in the repos.
+
+## The first Phosphor app brings the repository
+
+Goal (Dennis, 2027-01-01): whichever Phosphor app somebody installs first, the whole suite's repository is set up along with it, so every app shows up in Software or Discover and gets its updates.
+
+- From Software, Discover or `dnf install phosphor-...`, it already is: the app comes from the repository.
+- Phosphor Petra Installer sets the repository up before the first Phosphor app.
+- Still open: somebody who downloads a single `.rpm`. An RPM can't install a second package while it is being installed, and a package that quietly adds a software source and its signing key is something Fedora and EPEL won't accept. The plan is that the app notices at its first start, says what it would add, and does it with one click.
 
 ## Phosphor as conductor
 
@@ -57,6 +72,6 @@ Every app above has a first version. Next is a testing pass on real hardware, on
 - Voice: Phosphor's Whisper path drives all of it.
 - Phone: Phosphor Link becomes the remote for Show and Shot, the camera for Scan, the endpoint for Share, the pre-boot guide for Drivers, and the alert channel for Vault.
 
-## Petra Setup tie-in
+## Phosphor Petra Installer tie-in
 
-Petra Setup gets a "newcomer" profile that installs Doctor, Drivers, Rewind, Shield and Migrate by default, and a "creator" profile for Film, Photo, Mic, Burn and Doc Doc. Petra Setup runs the petra-checks crate at the end of setup to verify the machine, and points to Doctor for anything later.
+The "New to Linux" starting point installs Doctor, Drivers, Rewind and Shield by default, and Migrate once it is released. "Creator" is for Film, Photo, Mic, Burn and Docs. Its next update offers every released app; the list is in [its roadmap](https://github.com/The-Cate-Tech/petra-setup/blob/main/docs/ROADMAP.md). The installer runs the petra-checks crate at the end of setup to verify the machine, and points to Doctor for anything later.
