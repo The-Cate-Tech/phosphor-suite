@@ -90,5 +90,6 @@ The suite is written with AI assistance (Claude, by Anthropic). Dennis Godowsky 
 | [DESIGN-GUIDE.md](DESIGN-GUIDE.md) | The look, icons, suite rules, stack |
 | [SHARED-CRATES.md](SHARED-CRATES.md) | Code shared between apps, and who uses it |
 | [REPO-TEMPLATE.md](REPO-TEMPLATE.md) | The doc set every app repo carries |
+| [SECURITY-AUDITS.md](SECURITY-AUDITS.md) | What audits found, and what was done about it |
 
 Copyright (C) 2026 Dennis Walter Godowsky. GPL-3.0-or-later.
