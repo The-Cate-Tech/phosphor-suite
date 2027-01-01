@@ -8,7 +8,7 @@ Answer the app's OPEN-QUESTIONS.md first and move each answer into its DECISIONS
 
 ## The new apps
 
-Which are released, and in which version, is in the [README](README.md#apps). Below is what each is for, including parts that are still to come.
+Which are released is in the [README](README.md#apps). Below is what each is for, including parts that are still to come.
 
 Newcomer rescue:
 - Doctor: "something's wrong" explained in plain English, with the fix shown before it runs. Works at a TTY with no graphics.
